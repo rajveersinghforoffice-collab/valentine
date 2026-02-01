@@ -1,0 +1,89 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentine 💖</title>
+  <style>
+    body {
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffd6e8, #ffeef5);
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+    .box {
+      text-align: center;
+      padding: 30px;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+    h1 { color: #e6005c; }
+    h3 { color: #ff4d79; margin-bottom: 25px; }
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      margin: 10px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+    #yes { background-color: #ff4d79; color: white; }
+    #no {
+      background-color: #999;
+      color: white;
+      position: absolute;
+    }
+    #gif {
+      display: none;
+      margin-top: 20px;
+    }
+    img {
+      width: 260px;
+      border-radius: 15px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Will you be my Valentine, 💖</h1>
+    <h3>Falguni Sharma?</h3>
+
+    <button id="yes">Yes 💕</button>
+    <button id="no">No 🙈</button>
+
+    <div id="gif">
+      <h2>You had no choice 😌❤️</h2>
+      <p>Because you already stole my heart 💘</p>
+      <img src="https://media.giphy.com/media/I0MYt5jPR6QX5pnqM/giphy.gif">
+    </div>
+  </div>
+
+  <script>
+    const noButton = document.getElementById("no");
+    const yesButton = document.getElementById("yes");
+    const gifDiv = document.getElementById("gif");
+
+    noButton.style.left = "60%";
+    noButton.style.top = "60%";
+
+    noButton.addEventListener("mouseover", () => {
+      const x = Math.random() * (window.innerWidth - 120);
+      const y = Math.random() * (window.innerHeight - 60);
+      noButton.style.left = x + "px";
+      noButton.style.top = y + "px";
+    });
+
+    yesButton.addEventListener("click", () => {
+      gifDiv.style.display = "block";
+    });
+  </script>
+</body>
+</html>
